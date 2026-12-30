@@ -1,0 +1,6 @@
+﻿indikator,satuan,nama_kolom
+Jumlah penduduk miskin,ribu jiwa,jumlah_penduduk_miskin_ribu_jiwa
+Persentase penduduk miskin (P0),persen,persentase_penduduk_miskin_p0
+Indeks kedalaman kemiskinan (P1),indeks,indeks_kedalaman_kemiskinan_p1
+Indeks keparahan kemiskinan (P2),indeks,indeks_keparahan_kemiskinan_p2
+Garis kemiskinan,rupiah/kapita/bulan,garis_kemiskinan_rp_perkapita_bulan

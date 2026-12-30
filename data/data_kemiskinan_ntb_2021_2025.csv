@@ -1,0 +1,51 @@
+﻿tahun,kabupaten_kota,jumlah_penduduk_miskin_ribu_jiwa,persentase_penduduk_miskin_p0,indeks_kedalaman_kemiskinan_p1,indeks_keparahan_kemiskinan_p2,garis_kemiskinan_rp_perkapita_bulan,periode_referensi
+2021,Lombok Barat,105.24,14.47,1.7,0.31,466495,Maret
+2021,Lombok Tengah,131.94,13.44,1.69,0.35,447200,Maret
+2021,Lombok Timur,190.84,15.38,2.88,0.88,472304,Maret
+2021,Sumbawa,65.99,13.91,1.78,0.41,376307,Maret
+2021,Dompu,33.26,12.6,1.33,0.25,370120,Maret
+2021,Bima,75.49,14.88,1.32,0.26,363228,Maret
+2021,Sumbawa Barat,21.51,13.54,2.68,0.67,499013,Maret
+2021,Lombok Utara,61.7,27.04,5.69,1.66,478906,Maret
+2021,Kota Mataram,44.45,8.65,0.93,0.19,524762,Maret
+2021,Kota Bima,16.22,8.88,1.12,0.21,399193,Maret
+2022,Lombok Barat,99.01,13.39,1.82,0.4,503509,Maret
+2022,Lombok Tengah,128.0,12.89,2.01,0.44,480657,Maret
+2022,Lombok Timur,189.64,15.14,2.58,0.85,503525,Maret
+2022,Sumbawa,64.73,13.5,2.52,0.71,404396,Maret
+2022,Dompu,33.27,12.4,1.49,0.32,404413,Maret
+2022,Bima,74.46,14.5,2.4,0.65,395040,Maret
+2022,Sumbawa Barat,21.28,13.02,2.64,0.73,518619,Maret
+2022,Lombok Utara,59.82,25.93,6.08,1.97,514755,Maret
+2022,Kota Mataram,45.3,8.63,1.18,0.26,562661,Maret
+2022,Kota Bima,16.44,8.8,1.28,0.27,432959,Maret
+2023,Lombok Barat,102.71,13.67,1.78,0.4,546421,Maret
+2023,Lombok Tengah,129.74,12.93,2.12,0.52,520852,Maret
+2023,Lombok Timur,197.63,15.63,3.57,1.16,546404,Maret
+2023,Sumbawa,67.4,13.91,2.27,0.56,441977,Maret
+2023,Dompu,34.38,12.62,1.84,0.39,442451,Maret
+2023,Bima,74.74,14.39,2.19,0.49,429327,Maret
+2023,Sumbawa Barat,21.77,12.95,2.03,0.48,565599,Maret
+2023,Lombok Utara,60.13,25.8,4.44,1.24,556462,Maret
+2023,Kota Mataram,46.21,8.62,1.94,0.58,616536,Maret
+2023,Kota Bima,16.53,8.67,1.5,0.33,471841,Maret
+2024,Lombok Barat,96.57,12.65,1.84,0.43,576478,Maret
+2024,Lombok Tengah,122.32,12.07,1.56,0.27,549400,Maret
+2024,Lombok Timur,185.03,14.51,2.66,0.77,583957,Maret
+2024,Sumbawa,63.0,12.87,1.98,0.53,477774,Maret
+2024,Dompu,32.08,11.59,1.62,0.32,469647,Maret
+2024,Bima,72.92,13.88,1.89,0.41,451386,Maret
+2024,Sumbawa Barat,21.13,12.23,2.33,0.65,611142,Maret
+2024,Lombok Utara,56.43,23.96,4.81,1.35,594789,Maret
+2024,Kota Mataram,43.74,8.0,2.15,0.68,657667,Maret
+2024,Kota Bima,15.81,8.12,1.44,0.39,496096,Maret
+2025,Lombok Barat,92.12,11.9,1.14,0.19,594141,Maret
+2025,Lombok Tengah,109.25,10.68,1.51,0.31,568910,Maret
+2025,Lombok Timur,173.79,13.53,2.46,0.61,602564,Maret
+2025,Sumbawa,58.23,11.79,1.61,0.35,492991,Maret
+2025,Dompu,31.27,11.15,1.31,0.22,484327,Maret
+2025,Bima,66.81,12.59,1.37,0.25,465479,Maret
+2025,Sumbawa Barat,19.46,10.98,2.17,0.65,629139,Maret
+2025,Lombok Utara,49.28,20.74,2.7,0.6,611125,Maret
+2025,Kota Mataram,39.82,7.15,1.34,0.35,689992,Maret
+2025,Kota Bima,14.54,7.33,0.53,0.07,520143,Maret
