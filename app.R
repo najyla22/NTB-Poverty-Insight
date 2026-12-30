@@ -7,7 +7,6 @@
 
 # 1. PENGATURAN DIREKTORI DAN PACKAGE -------------------------
 
-setwd("~/Documents/NTB_Poverty_Insight")
 
 library(shiny)
 library(bslib)
